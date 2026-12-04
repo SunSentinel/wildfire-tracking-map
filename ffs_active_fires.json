@@ -1,26 +1,6 @@
 {
-  "updated_at": "2026-12-03T18:58:44.491533Z",
+  "updated_at": "2026-12-04T09:52:26.238698Z",
   "incidents": [
-    {
-      "id": "c1cfb5b1-084a-44a0-8f41-f64d8224c057",
-      "incident_number": "261700271",
-      "incident_code": "2026-FLFLS-261700271",
-      "name": "Illegal Burn - Everglades Blvd (11)",
-      "status": "Reported",
-      "category": "Wildfire",
-      "acres": 0.0,
-      "containment_percent": 0,
-      "county": "Collier",
-      "field_unit": "Caloosahatchee",
-      "region": "Region 4",
-      "protecting_unit": "FLFLS - Florida Forest Service",
-      "resources_assigned": 4,
-      "discovery_time": "2026-12-03T18:11:00",
-      "status_updated_time": "2026-12-03T18:11:00",
-      "latitude": 26.247526168823242,
-      "longitude": -81.54377746582031,
-      "is_obscured": false
-    },
     {
       "id": "bb2b7fca-8965-4797-a0e0-e4b3ed5d52af",
       "incident_number": "260601105",

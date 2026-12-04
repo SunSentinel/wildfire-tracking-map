@@ -1,3 +1,2 @@
 id,incident_number,incident_code,name,status,category,acres,containment_percent,county,field_unit,region,protecting_unit,resources_assigned,discovery_time,status_updated_time,latitude,longitude,is_obscured
-c1cfb5b1-084a-44a0-8f41-f64d8224c057,261700271,2026-FLFLS-261700271,Illegal Burn - Everglades Blvd (11),Reported,Wildfire,0.0,0,Collier,Caloosahatchee,Region 4,FLFLS - Florida Forest Service,4,2026-12-03T18:11:00,2026-12-03T18:11:00,26.247526168823242,-81.54377746582031,False
 bb2b7fca-8965-4797-a0e0-e4b3ed5d52af,260601105,2026-FLFLS-260601105,BEE HAVEN (2) (24-06),Active,Wildfire,2060.0,90,Hamilton,Suwannee,Region 2,FLFLS - Florida Forest Service,0,2026-10-21T19:40:00,2026-10-21T19:45:02,30.495134353637695,-82.85758972167969,False
