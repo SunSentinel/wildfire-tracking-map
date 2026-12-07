@@ -1,26 +1,6 @@
 {
-  "updated_at": "2026-12-07T05:44:27.360395Z",
+  "updated_at": "2026-12-07T18:09:13.390296Z",
   "incidents": [
-    {
-      "id": "fa6e0e45-5052-42d6-9c9e-830d25651fe8",
-      "incident_number": "260800889",
-      "incident_code": "2026-FLFLS-260800889",
-      "name": "OSI- SLOAN 1436026 SR 207(54)",
-      "status": "Reported",
-      "category": "Wildfire",
-      "acres": 0.0,
-      "containment_percent": 0,
-      "county": "Putnam",
-      "field_unit": "Waccasassa",
-      "region": "Region 2",
-      "protecting_unit": "FLFLS - Florida Forest Service",
-      "resources_assigned": 0,
-      "discovery_time": "2026-12-04T14:38:00",
-      "status_updated_time": "2026-12-04T14:38:00",
-      "latitude": 29.648170471191406,
-      "longitude": -81.59463500976562,
-      "is_obscured": false
-    },
     {
       "id": "bb2b7fca-8965-4797-a0e0-e4b3ed5d52af",
       "incident_number": "260601105",
