@@ -6,34 +6,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -81.8191146850586,
-          30.59848976135254
-        ]
-      },
-      "properties": {
-        "id": "9f9750ee-acd0-408f-8ca5-5c3e7f19d9c3",
-        "incident_number": "260700715",
-        "incident_code": "2026-FLFLS-260700715",
-        "name": "04-45 Jones (631 Musslewhite Road- Callahan) OSI",
-        "status": "Reported",
-        "category": "Wildfire",
-        "acres": 0.0,
-        "containment_percent": 0,
-        "county": "Nassau",
-        "field_unit": "Jacksonville",
-        "region": "Region 2",
-        "protecting_unit": "FLFLS - Florida Forest Service",
-        "resources_assigned": 0,
-        "discovery_time": "2026-12-09T18:54:34",
-        "status_updated_time": "2026-12-09T18:54:34",
-        "is_obscured": false
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -82.85758972167969,
           30.495134353637695
         ]
