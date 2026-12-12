@@ -1,3 +1,2 @@
 id,incident_number,incident_code,name,status,category,acres,containment_percent,county,field_unit,region,protecting_unit,resources_assigned,discovery_time,status_updated_time,latitude,longitude,is_obscured
-57b035eb-23cb-49b9-a07f-8c4242030859,261700273,2026-FLFLS-261700273,54th Ave SE (11),Contained,Wildfire,0.25,100,Collier,Caloosahatchee,Region 4,FLFLS - Florida Forest Service,1,2026-12-11T03:05:00,2026-12-11T06:33:00,26.137950897216797,-81.55110931396484,False
 bb2b7fca-8965-4797-a0e0-e4b3ed5d52af,260601105,2026-FLFLS-260601105,BEE HAVEN (2) (24-06),Active,Wildfire,2060.0,90,Hamilton,Suwannee,Region 2,FLFLS - Florida Forest Service,0,2026-10-21T19:40:00,2026-10-21T19:45:02,30.495134353637695,-82.85758972167969,False

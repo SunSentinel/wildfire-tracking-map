@@ -6,34 +6,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -81.55110931396484,
-          26.137950897216797
-        ]
-      },
-      "properties": {
-        "id": "57b035eb-23cb-49b9-a07f-8c4242030859",
-        "incident_number": "261700273",
-        "incident_code": "2026-FLFLS-261700273",
-        "name": "54th Ave SE (11)",
-        "status": "Contained",
-        "category": "Wildfire",
-        "acres": 0.25,
-        "containment_percent": 100,
-        "county": "Collier",
-        "field_unit": "Caloosahatchee",
-        "region": "Region 4",
-        "protecting_unit": "FLFLS - Florida Forest Service",
-        "resources_assigned": 1,
-        "discovery_time": "2026-12-11T03:05:00",
-        "status_updated_time": "2026-12-11T06:33:00",
-        "is_obscured": false
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -82.85758972167969,
           30.495134353637695
         ]
