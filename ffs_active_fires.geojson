@@ -6,34 +6,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -86.66374969482422,
-          30.979228973388672
-        ]
-      },
-      "properties": {
-        "id": "70029c49-63b8-4ddb-915c-09e19217bd5a",
-        "incident_number": "260100524",
-        "incident_code": "2026-FLFLS-260100524",
-        "name": "46-OSI-Petti/Mountain City Road",
-        "status": "Reported",
-        "category": "Wildfire",
-        "acres": 0.0,
-        "containment_percent": 0,
-        "county": "Okaloosa",
-        "field_unit": "Blackwater",
-        "region": "Region 1",
-        "protecting_unit": "FLFLS - Florida Forest Service",
-        "resources_assigned": 0,
-        "discovery_time": "2026-12-12T14:05:00",
-        "status_updated_time": "2026-12-12T14:05:00",
-        "is_obscured": false
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -82.85758972167969,
           30.495134353637695
         ]
