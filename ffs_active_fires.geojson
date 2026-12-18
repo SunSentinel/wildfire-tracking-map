@@ -6,34 +6,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -81.08575439453125,
-          27.569787979125977
-        ]
-      },
-      "properties": {
-        "id": "9e2b60cb-4cf4-4551-a0bf-1ef2d5cd616f",
-        "incident_number": "261600886",
-        "incident_code": "2026-FLFLS-261600886",
-        "name": "Okeechobee",
-        "status": "Reported",
-        "category": "Wildfire",
-        "acres": 0.0,
-        "containment_percent": 0,
-        "county": "Okeechobee",
-        "field_unit": "Okeechobee",
-        "region": "Region 4",
-        "protecting_unit": "FLFLS - Florida Forest Service",
-        "resources_assigned": 0,
-        "discovery_time": "2026-12-18T04:45:00",
-        "status_updated_time": "2026-12-18T04:45:00",
-        "is_obscured": false
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -82.85758972167969,
           30.495134353637695
         ]

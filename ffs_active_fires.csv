@@ -1,3 +1,2 @@
 id,incident_number,incident_code,name,status,category,acres,containment_percent,county,field_unit,region,protecting_unit,resources_assigned,discovery_time,status_updated_time,latitude,longitude,is_obscured
-9e2b60cb-4cf4-4551-a0bf-1ef2d5cd616f,261600886,2026-FLFLS-261600886,Okeechobee,Reported,Wildfire,0.0,0,Okeechobee,Okeechobee,Region 4,FLFLS - Florida Forest Service,0,2026-12-18T04:45:00,2026-12-18T04:45:00,27.569787979125977,-81.08575439453125,False
 bb2b7fca-8965-4797-a0e0-e4b3ed5d52af,260601105,2026-FLFLS-260601105,BEE HAVEN (2) (24-06),Active,Wildfire,2060.0,90,Hamilton,Suwannee,Region 2,FLFLS - Florida Forest Service,0,2026-10-21T19:40:00,2026-10-21T19:45:02,30.495134353637695,-82.85758972167969,False
