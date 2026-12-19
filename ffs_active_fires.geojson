@@ -15,7 +15,7 @@
         "incident_number": "261100779",
         "incident_code": "2026-FLFLS-261100779",
         "name": "OSI ZIMMER 14th STREET (51)",
-        "status": "Reported",
+        "status": "Active",
         "category": "Wildfire",
         "acres": 0.0,
         "containment_percent": 0,
@@ -23,9 +23,9 @@
         "field_unit": "Withlacoochee",
         "region": "Region 3",
         "protecting_unit": "FLFLS - Florida Forest Service",
-        "resources_assigned": 0,
+        "resources_assigned": 3,
         "discovery_time": "2026-12-19T17:08:27",
-        "status_updated_time": "2026-12-19T17:08:27",
+        "status_updated_time": "2026-12-19T18:10:35",
         "is_obscured": false
       }
     },
