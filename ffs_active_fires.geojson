@@ -6,6 +6,34 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -82.65097045898438,
+          30.225860595703125
+        ]
+      },
+      "properties": {
+        "id": "72596ca0-524e-4e5e-b9ba-b6e0454ecbbf",
+        "incident_number": "260601209",
+        "incident_code": "2026-FLFLS-260601209",
+        "name": "MCCALL RD (12)",
+        "status": "Contained",
+        "category": "Wildfire",
+        "acres": 0.0,
+        "containment_percent": 100,
+        "county": "Columbia",
+        "field_unit": "Suwannee",
+        "region": "Region 2",
+        "protecting_unit": "FLFLS - Florida Forest Service",
+        "resources_assigned": 0,
+        "discovery_time": "2026-12-19T20:10:00",
+        "status_updated_time": "2026-12-19T20:49:00",
+        "is_obscured": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -82.19892883300781,
           28.396709442138672
         ]
@@ -23,7 +51,7 @@
         "field_unit": "Withlacoochee",
         "region": "Region 3",
         "protecting_unit": "FLFLS - Florida Forest Service",
-        "resources_assigned": 3,
+        "resources_assigned": 0,
         "discovery_time": "2026-12-19T17:08:27",
         "status_updated_time": "2026-12-19T18:10:35",
         "is_obscured": false
