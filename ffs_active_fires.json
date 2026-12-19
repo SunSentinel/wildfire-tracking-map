@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-18T22:57:47.622036Z",
+  "updated_at": "2026-12-19T01:54:41.206678Z",
   "incidents": [
     {
       "id": "c9fc5b22-ab52-48fd-8dcc-48e9f078c773",
       "incident_number": "260100529",
       "incident_code": "2026-FLFLS-260100529",
-      "name": "Indian Ford Rd (57)",
+      "name": "57-MA-Indian Ford Road",
       "status": "Active",
       "category": "Wildfire",
       "acres": 0.0,
@@ -14,7 +14,7 @@
       "field_unit": "Blackwater",
       "region": "Region 1",
       "protecting_unit": "FLFLS - Florida Forest Service",
-      "resources_assigned": 3,
+      "resources_assigned": 0,
       "discovery_time": "2026-12-18T21:02:57",
       "status_updated_time": "2026-12-18T21:06:16",
       "latitude": 30.70916748046875,
