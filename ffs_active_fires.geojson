@@ -6,34 +6,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -86.95108032226562,
-          30.70916748046875
-        ]
-      },
-      "properties": {
-        "id": "c9fc5b22-ab52-48fd-8dcc-48e9f078c773",
-        "incident_number": "260100529",
-        "incident_code": "2026-FLFLS-260100529",
-        "name": "57-MA-Indian Ford Road",
-        "status": "Active",
-        "category": "Wildfire",
-        "acres": 0.0,
-        "containment_percent": 0,
-        "county": "Santa Rosa",
-        "field_unit": "Blackwater",
-        "region": "Region 1",
-        "protecting_unit": "FLFLS - Florida Forest Service",
-        "resources_assigned": 0,
-        "discovery_time": "2026-12-18T21:02:57",
-        "status_updated_time": "2026-12-18T21:06:16",
-        "is_obscured": false
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -82.85758972167969,
           30.495134353637695
         ]

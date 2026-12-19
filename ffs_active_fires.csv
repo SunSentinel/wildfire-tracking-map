@@ -1,3 +1,2 @@
 id,incident_number,incident_code,name,status,category,acres,containment_percent,county,field_unit,region,protecting_unit,resources_assigned,discovery_time,status_updated_time,latitude,longitude,is_obscured
-c9fc5b22-ab52-48fd-8dcc-48e9f078c773,260100529,2026-FLFLS-260100529,57-MA-Indian Ford Road,Active,Wildfire,0.0,0,Santa Rosa,Blackwater,Region 1,FLFLS - Florida Forest Service,0,2026-12-18T21:02:57,2026-12-18T21:06:16,30.70916748046875,-86.95108032226562,False
 bb2b7fca-8965-4797-a0e0-e4b3ed5d52af,260601105,2026-FLFLS-260601105,BEE HAVEN (2) (24-06),Active,Wildfire,2060.0,90,Hamilton,Suwannee,Region 2,FLFLS - Florida Forest Service,0,2026-10-21T19:40:00,2026-10-21T19:45:02,30.495134353637695,-82.85758972167969,False
