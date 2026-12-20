@@ -6,6 +6,34 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -82.31307983398438,
+          28.910120010375977
+        ]
+      },
+      "properties": {
+        "id": "c650514e-8794-47d1-be64-81527b6b7507",
+        "incident_number": "261100780",
+        "incident_code": "2026-FLFLS-261100780",
+        "name": "POTTS (09)",
+        "status": "Active",
+        "category": "Wildfire",
+        "acres": 1.0,
+        "containment_percent": 0,
+        "county": "Citrus",
+        "field_unit": "Withlacoochee",
+        "region": "Region 3",
+        "protecting_unit": "FLFLS - Florida Forest Service",
+        "resources_assigned": 3,
+        "discovery_time": "2026-12-20T18:39:01",
+        "status_updated_time": "2026-12-20T18:52:50",
+        "is_obscured": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -82.65097045898438,
           30.225860595703125
         ]
@@ -17,13 +45,13 @@
         "name": "MCCALL RD (12)",
         "status": "Contained",
         "category": "Wildfire",
-        "acres": 0.0,
+        "acres": 1.0,
         "containment_percent": 100,
         "county": "Columbia",
         "field_unit": "Suwannee",
         "region": "Region 2",
         "protecting_unit": "FLFLS - Florida Forest Service",
-        "resources_assigned": 3,
+        "resources_assigned": 0,
         "discovery_time": "2026-12-19T20:10:00",
         "status_updated_time": "2026-12-19T20:49:00",
         "is_obscured": false
