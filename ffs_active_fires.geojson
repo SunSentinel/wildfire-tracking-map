@@ -6,15 +6,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -82.31307983398438,
-          28.910120010375977
+          -82.31371307373047,
+          28.909671783447266
         ]
       },
       "properties": {
         "id": "c650514e-8794-47d1-be64-81527b6b7507",
         "incident_number": "261100780",
         "incident_code": "2026-FLFLS-261100780",
-        "name": "POTTS (09)",
+        "name": "ISLAND (09)",
         "status": "Active",
         "category": "Wildfire",
         "acres": 1.0,
@@ -23,7 +23,7 @@
         "field_unit": "Withlacoochee",
         "region": "Region 3",
         "protecting_unit": "FLFLS - Florida Forest Service",
-        "resources_assigned": 3,
+        "resources_assigned": 0,
         "discovery_time": "2026-12-20T18:39:01",
         "status_updated_time": "2026-12-20T18:52:50",
         "is_obscured": false
