@@ -23,37 +23,9 @@
         "field_unit": "Suwannee",
         "region": "Region 2",
         "protecting_unit": "FLFLS - Florida Forest Service",
-        "resources_assigned": 0,
+        "resources_assigned": 3,
         "discovery_time": "2026-12-19T20:10:00",
         "status_updated_time": "2026-12-19T20:49:00",
-        "is_obscured": false
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -82.19892883300781,
-          28.396709442138672
-        ]
-      },
-      "properties": {
-        "id": "72bb8a28-7ec6-49ea-8a8d-b3f913974355",
-        "incident_number": "261100779",
-        "incident_code": "2026-FLFLS-261100779",
-        "name": "OSI ZIMMER 14th STREET (51)",
-        "status": "Active",
-        "category": "Wildfire",
-        "acres": 0.0,
-        "containment_percent": 0,
-        "county": "Pasco",
-        "field_unit": "Withlacoochee",
-        "region": "Region 3",
-        "protecting_unit": "FLFLS - Florida Forest Service",
-        "resources_assigned": 0,
-        "discovery_time": "2026-12-19T17:08:27",
-        "status_updated_time": "2026-12-19T18:10:35",
         "is_obscured": false
       }
     },
