@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T09:00:06.832075Z",
+  "updated_at": "2026-12-29T17:03:06.338098Z",
   "incidents": [
     {
       "id": "732e6f35-5e94-4177-9651-a37db4071f9e",
@@ -8,13 +8,13 @@
       "name": "CORMONRANT (05)",
       "status": "Contained",
       "category": "Wildfire",
-      "acres": 5.0,
+      "acres": 7.6,
       "containment_percent": 100,
       "county": "Brevard",
       "field_unit": "Orlando",
       "region": "Region 3",
       "protecting_unit": "FLFLS - Florida Forest Service",
-      "resources_assigned": 0,
+      "resources_assigned": 5,
       "discovery_time": "2026-12-28T21:30:52",
       "status_updated_time": "2026-12-29T00:48:49",
       "latitude": 27.949167251586914,
