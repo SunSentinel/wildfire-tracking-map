@@ -6,6 +6,34 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -80.70305633544922,
+          27.949167251586914
+        ]
+      },
+      "properties": {
+        "id": "732e6f35-5e94-4177-9651-a37db4071f9e",
+        "incident_number": "261200689",
+        "incident_code": "2026-FLFLS-261200689",
+        "name": "CORMONRANT (05)",
+        "status": "Contained",
+        "category": "Wildfire",
+        "acres": 5.0,
+        "containment_percent": 100,
+        "county": "Brevard",
+        "field_unit": "Orlando",
+        "region": "Region 3",
+        "protecting_unit": "FLFLS - Florida Forest Service",
+        "resources_assigned": 0,
+        "discovery_time": "2026-12-28T21:30:52",
+        "status_updated_time": "2026-12-29T00:48:49",
+        "is_obscured": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -82.31371307373047,
           28.909671783447266
         ]
@@ -26,34 +54,6 @@
         "resources_assigned": 0,
         "discovery_time": "2026-12-20T18:39:01",
         "status_updated_time": "2026-12-21T03:46:21",
-        "is_obscured": false
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -82.65097045898438,
-          30.225860595703125
-        ]
-      },
-      "properties": {
-        "id": "72596ca0-524e-4e5e-b9ba-b6e0454ecbbf",
-        "incident_number": "260601209",
-        "incident_code": "2026-FLFLS-260601209",
-        "name": "MCCALL RD (12)",
-        "status": "Contained",
-        "category": "Wildfire",
-        "acres": 1.0,
-        "containment_percent": 100,
-        "county": "Columbia",
-        "field_unit": "Suwannee",
-        "region": "Region 2",
-        "protecting_unit": "FLFLS - Florida Forest Service",
-        "resources_assigned": 0,
-        "discovery_time": "2026-12-19T20:10:00",
-        "status_updated_time": "2026-12-19T20:49:00",
         "is_obscured": false
       }
     },
