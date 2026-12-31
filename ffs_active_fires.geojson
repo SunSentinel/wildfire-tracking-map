@@ -6,6 +6,34 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -87.23323059082031,
+          30.5187931060791
+        ]
+      },
+      "properties": {
+        "id": "0944433e-63a2-4f44-bcdb-43487e7e50a4",
+        "incident_number": "260100539",
+        "incident_code": "2026-FLFLS-260100539",
+        "name": "East Johnson Avenue (17)",
+        "status": "Controlled",
+        "category": "Wildfire",
+        "acres": 0.5,
+        "containment_percent": 100,
+        "county": "Escambia",
+        "field_unit": "Blackwater",
+        "region": "Region 1",
+        "protecting_unit": "FLFLS - Florida Forest Service",
+        "resources_assigned": 0,
+        "discovery_time": "2026-12-31T08:00:00",
+        "status_updated_time": "2026-12-31T20:14:41",
+        "is_obscured": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -80.70305633544922,
           27.949167251586914
         ]
@@ -15,7 +43,7 @@
         "incident_number": "261200689",
         "incident_code": "2026-FLFLS-261200689",
         "name": "CORMONRANT (05)",
-        "status": "Contained",
+        "status": "Controlled",
         "category": "Wildfire",
         "acres": 7.6,
         "containment_percent": 100,
@@ -23,9 +51,9 @@
         "field_unit": "Orlando",
         "region": "Region 3",
         "protecting_unit": "FLFLS - Florida Forest Service",
-        "resources_assigned": 3,
+        "resources_assigned": 0,
         "discovery_time": "2026-12-28T21:30:52",
-        "status_updated_time": "2026-12-29T00:48:49",
+        "status_updated_time": "2026-12-31T15:29:50",
         "is_obscured": false
       }
     },
@@ -51,7 +79,7 @@
         "field_unit": "Suwannee",
         "region": "Region 2",
         "protecting_unit": "FLFLS - Florida Forest Service",
-        "resources_assigned": 2,
+        "resources_assigned": 0,
         "discovery_time": "2026-10-21T19:40:00",
         "status_updated_time": "2026-10-21T19:45:02",
         "is_obscured": false
