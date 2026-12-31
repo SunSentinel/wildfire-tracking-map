@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T06:59:42.488211Z",
+  "updated_at": "2026-12-31T15:10:47.641332Z",
   "incidents": [
     {
       "id": "732e6f35-5e94-4177-9651-a37db4071f9e",
@@ -14,7 +14,7 @@
       "field_unit": "Orlando",
       "region": "Region 3",
       "protecting_unit": "FLFLS - Florida Forest Service",
-      "resources_assigned": 0,
+      "resources_assigned": 3,
       "discovery_time": "2026-12-28T21:30:52",
       "status_updated_time": "2026-12-29T00:48:49",
       "latitude": 27.949167251586914,
@@ -34,7 +34,7 @@
       "field_unit": "Suwannee",
       "region": "Region 2",
       "protecting_unit": "FLFLS - Florida Forest Service",
-      "resources_assigned": 0,
+      "resources_assigned": 2,
       "discovery_time": "2026-10-21T19:40:00",
       "status_updated_time": "2026-10-21T19:45:02",
       "latitude": 30.495134353637695,
